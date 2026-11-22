@@ -56,10 +56,10 @@ export default function Footer() {
             <div className="footer-col">
               <p className="footer-col-title">Products</p>
               <ul>
-                <li><a href="https://ypym.app/radius" target="_blank" rel="noopener noreferrer">Radius (API)</a></li>
-                <li><a href="https://web-sitemap.ypym.app" target="_blank" rel="noopener noreferrer">Web Sitemap</a></li>
-                <li><a href="https://query-mapping.ypym.app" target="_blank" rel="noopener noreferrer">Query Mapping</a></li>
-                <li><a href="https://flow.ypym.app" target="_blank" rel="noopener noreferrer">Flow</a></li>
+                <li><a href="https://dbx.ypym.app/login" target="_blank" rel="noopener noreferrer">DBX Console</a></li>
+                <li><a href="https://web-sitemap.ypym.app/" target="_blank" rel="noopener noreferrer">Web Sitemap</a></li>
+                <li><a href="https://suite.ypym.app/mesa-analytics" target="_blank" rel="noopener noreferrer">Mesa Analytics</a></li>
+                <li><a href="https://suite.ypym.app/radius" target="_blank" rel="noopener noreferrer">Radius, Local SEO</a></li>
               </ul>
             </div>
 
@@ -81,6 +81,7 @@ export default function Footer() {
                 <li><a href="https://ypym.app/company" target="_blank" rel="noopener noreferrer">About Us</a></li>
                 <li><a href="https://ypym.app/career" target="_blank" rel="noopener noreferrer">Careers</a></li>
                 <li><a href="https://ypym.app/investment/get-quote" target="_blank" rel="noopener noreferrer">Get a Quote</a></li>
+                <li><a href="https://drive.google.com/file/d/1lo66j9YjFRfjjd_vAyCkTsxFTGF2Sbo-/view?usp=sharing" target="_blank" rel="noopener noreferrer nofollow">Download, 2027 Company Profile</a></li>
                 <li><a href="https://ypym.app/company/contact-us" target="_blank" rel="noopener noreferrer">Contact Us</a></li>
                 <li><a href="https://ypym.app/company/acceptable-use-policy" target="_blank" rel="noopener noreferrer">Acceptable Use Policy</a></li>
                 <li><a href="https://ypym.app/company/press" target="_blank" rel="noopener noreferrer">Press Release</a></li>

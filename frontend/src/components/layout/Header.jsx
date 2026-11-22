@@ -52,7 +52,7 @@ export default function Header() {
   const [langModalOpen, setLangModalOpen] = useState(false);
   const [isFlipped, setIsFlipped] = useState(false);
   const [activeSolDesc, setActiveSolDesc] = useState('sol-desc-bisnis');
-  const [activeMarDesc, setActiveMarDesc] = useState('mar-desc-mesa');
+  const [activeMarDesc, setActiveMarDesc] = useState('mar-desc-dbx');
   const [langSearch, setLangSearch] = useState('');
   const [rotatorIndex, setRotatorIndex] = useState(0);
   const [bottomNavVisible, setBottomNavVisible] = useState(false);
@@ -334,39 +334,25 @@ export default function Header() {
               <div className="drawer-inner">
                 <div className="drawer-left">
                   <h2>Software and API infrastructure supporting organic growth.</h2>
-                  <a href="https://hub.ypym.app/platform/query-mapping" className="ypym-cta-btn ypym-cta-btn--solid-black" style={{ margin: 0 }}>Product &amp; Research</a>
+                  <a href="https://hub.ypym.app/" className="ypym-cta-btn ypym-cta-btn--solid-black" style={{ margin: 0 }}>Product/App Docs</a>
                 </div>
                 <div className="drawer-right">
                   <div className="martech-grid">
                     <div className="drawer-link-list">
-                      <a href="https://suite.ypym.app/mesa-analytics" target="_blank" rel="noopener noreferrer" className="drawer-link-item" onMouseEnter={() => setActiveMarDesc('mar-desc-mesa')}><img className="product-menu-icon" src="/product-icons/mesa-analytics.png" alt="" aria-hidden="true" width="20" height="20" />Mesa Analytics<span className="menu-dot"></span></a>
-                      <a href="https://suite.ypym.app/radius" className="drawer-link-item" onMouseEnter={() => setActiveMarDesc('mar-desc-radius')}><img className="product-menu-icon" src="/product-icons/radius.png" alt="" aria-hidden="true" width="20" height="20" />Radius<span className="menu-dot"></span></a>
-                      <a href="https://suite.ypym.app/dbx" target="_blank" rel="noopener noreferrer" className="drawer-link-item" onMouseEnter={() => setActiveMarDesc('mar-desc-dbx')} onFocus={() => setActiveMarDesc('mar-desc-dbx')}><img className="product-menu-icon" src="/product-icons/dbx.png" alt="" aria-hidden="true" width="20" height="20" />Digital Brand Experience<span className="menu-dot"></span></a>
-                      <a href="https://web-sitemap.ypym.app" target="_blank" rel="noopener noreferrer" className="drawer-link-item" onMouseEnter={() => setActiveMarDesc('mar-desc-sitemap')}><img className="product-menu-icon" src="/product-icons/web-sitemap.png" alt="" aria-hidden="true" width="20" height="20" />Web Sitemap</a>
-                      <a href="https://suite.ypym.app/stream-e2ee" target="_blank" rel="noopener noreferrer" className="drawer-link-item" onMouseEnter={() => setActiveMarDesc('mar-desc-stream')}><img className="product-menu-icon" src="/product-icons/stream-e2ee.png" alt="" aria-hidden="true" width="20" height="20" />Stream E2EE</a>
-                      <a href="https://query-mapping.ypym.app" target="_blank" rel="noopener noreferrer" className="drawer-link-item" onMouseEnter={() => setActiveMarDesc('mar-desc-query')}><img className="product-menu-icon" src="/product-icons/query-mapping.png" alt="" aria-hidden="true" width="20" height="20" />Query Mapping</a>
+                      <a href="https://dbx.ypym.app/login" target="_blank" rel="noopener noreferrer" className="drawer-link-item" onMouseEnter={() => setActiveMarDesc('mar-desc-dbx')} onFocus={() => setActiveMarDesc('mar-desc-dbx')}><img className="product-menu-icon" src="/product-icons/dbx.png" alt="" aria-hidden="true" width="20" height="20" />DBX Console<span className="menu-dot"></span></a>
+                      <a href="https://web-sitemap.ypym.app/" target="_blank" rel="noopener noreferrer" className="drawer-link-item" onMouseEnter={() => setActiveMarDesc('mar-desc-sitemap')}><img className="product-menu-icon" src="/product-icons/web-sitemap.png" alt="" aria-hidden="true" width="20" height="20" />Web Sitemap</a>
+                      <a href="https://suite.ypym.app/mesa-analytics" target="_blank" rel="noopener noreferrer" className="drawer-link-item" onMouseEnter={() => setActiveMarDesc('mar-desc-mesa')}><img className="product-menu-icon" src="/product-icons/mesa-analytics.png" alt="" aria-hidden="true" width="20" height="20" />Mesa Analytics</a>
+                      <a href="https://suite.ypym.app/radius" className="drawer-link-item" onMouseEnter={() => setActiveMarDesc('mar-desc-radius')}><img className="product-menu-icon" src="/product-icons/radius.png" alt="" aria-hidden="true" width="20" height="20" />Radius, Local SEO</a>
                       <div className="drawer-divider"></div>
                       <a href="https://ypym.app/stack-management" className="drawer-link-item" onMouseEnter={() => setActiveMarDesc('mar-desc-managed')}>Managed Services <span style={{ fontSize: '11px', opacity: 0.65, fontWeight: 'normal' }}>(for Organic Marketing Infra)</span><span className="menu-dot"></span></a>
                       <a href="https://ypym.app/stack-management/integrations" className="drawer-link-item" onMouseEnter={() => setActiveMarDesc('mar-desc-integrations')}>Integrate with us</a>
                     </div>
                     <div className="mar-details-col">
-                      {activeMarDesc === 'mar-desc-mesa' && (
-                        <div className="mar-desc-item active">
-                          <h3 className="mar-desc-title">Mesa Analytics</h3>
-                          <p className="mar-desc-text">Next-generation privacy-first web & product analytics platform engineered for modern teams with sub-second queries and zero cookie-banner mandates.</p>
-                        </div>
-                      )}
-                      {activeMarDesc === 'mar-desc-radius' && (
-                        <div className="mar-desc-item active">
-                          <h3 className="mar-desc-title">Radius</h3>
-                          <p className="mar-desc-text">Spatial intelligence and location-based discovery engine providing granular geocoding, coverage heatmaps, and geospatial analytics.</p>
-                        </div>
-                      )}
                       {activeMarDesc === 'mar-desc-dbx' && (
                         <div className="mar-desc-item active">
-                          <h3 className="mar-desc-title">Digital Brand Experience</h3>
+                          <h3 className="mar-desc-title">DBX Console</h3>
                           <p className="mar-desc-text">Enterprise digital brand experience platform for orchestrating unified identity, assets, and brand experiences.</p>
-                          <div className="dbx-menu-actions" role="group" aria-label="Digital Brand Experience">
+                          <div className="dbx-menu-actions" role="group" aria-label="DBX Console">
                             <a href="https://dbx.ypym.app/login" target="_blank" rel="noopener noreferrer">Platform ↗</a>
                             <a href="https://suite.ypym.app/dbx" target="_blank" rel="noopener noreferrer">Product Page ↗</a>
                             <a href="https://hub.ypym.app/platform/dbx" target="_blank" rel="noopener noreferrer">Docs ↗</a>
@@ -379,16 +365,16 @@ export default function Header() {
                           <p className="mar-desc-text">Smart sitemap generator that manages crawl priority and indexing of large-scale dynamic web pages. Guarantees search engines crawl your latest pages instantly.</p>
                         </div>
                       )}
-                      {activeMarDesc === 'mar-desc-stream' && (
+                      {activeMarDesc === 'mar-desc-mesa' && (
                         <div className="mar-desc-item active">
-                          <h3 className="mar-desc-title">Stream E2EE</h3>
-                          <p className="mar-desc-text">Decentralized, zero-knowledge end-to-end encrypted team chat and collaborative messaging infrastructure built on open federation protocols.</p>
+                          <h3 className="mar-desc-title">Mesa Analytics</h3>
+                          <p className="mar-desc-text">Next-generation privacy-first web & product analytics platform engineered for modern teams with sub-second queries and zero cookie-banner mandates.</p>
                         </div>
                       )}
-                      {activeMarDesc === 'mar-desc-query' && (
+                      {activeMarDesc === 'mar-desc-radius' && (
                         <div className="mar-desc-item active">
-                          <h3 className="mar-desc-title">Query Mapping</h3>
-                          <p className="mar-desc-text">Advanced analytics tool to map user search intent with your site's information architecture. Automatically discovers keyword gaps and recommends internal linking structures.</p>
+                          <h3 className="mar-desc-title">Radius, Local SEO</h3>
+                          <p className="mar-desc-text">Spatial intelligence and location-based discovery engine providing granular geocoding, coverage heatmaps, and geospatial analytics.</p>
                         </div>
                       )}
                       {activeMarDesc === 'mar-desc-managed' && (
@@ -581,16 +567,10 @@ export default function Header() {
             <div className="accordion-item">
               <span className="accordion-trigger-label">Software & APIs</span>
               <div className="accordion-links">
-                <a href="https://suite.ypym.app/mesa-analytics" target="_blank" rel="noopener noreferrer">Mesa Analytics<span className="menu-dot"></span></a>
-                <a href="https://suite.ypym.app/radius">Radius<span className="menu-dot"></span></a>
-                <div className="dbx-mobile-product"><a href="https://suite.ypym.app/dbx" target="_blank" rel="noopener noreferrer">Digital Brand Experience</a><div className="dbx-menu-actions" role="group" aria-label="Digital Brand Experience">
-                            <a href="https://dbx.ypym.app/login" target="_blank" rel="noopener noreferrer">Platform ↗</a>
-                            <a href="https://suite.ypym.app/dbx" target="_blank" rel="noopener noreferrer">Product Page ↗</a>
-                            <a href="https://hub.ypym.app/platform/dbx" target="_blank" rel="noopener noreferrer">Docs ↗</a>
-                          </div></div>
-                <a href="https://web-sitemap.ypym.app" target="_blank" rel="noopener noreferrer">Web Sitemap</a>
-                <a href="https://suite.ypym.app/stream-e2ee" target="_blank" rel="noopener noreferrer">Stream E2EE</a>
-                <a href="https://query-mapping.ypym.app" target="_blank" rel="noopener noreferrer">Query Mapping</a>
+                <a href="https://dbx.ypym.app/login" target="_blank" rel="noopener noreferrer">DBX Console</a>
+                <a href="https://web-sitemap.ypym.app/" target="_blank" rel="noopener noreferrer">Web Sitemap</a>
+                <a href="https://suite.ypym.app/mesa-analytics" target="_blank" rel="noopener noreferrer">Mesa Analytics</a>
+                <a href="https://suite.ypym.app/radius">Radius, Local SEO</a>
                 <div className="accordion-divider"></div>
                 <a href="https://ypym.app/stack-management">Managed Services<span className="menu-dot"></span></a>
                 <a href="https://ypym.app/stack-management/integrations">Integrate with us</a>
