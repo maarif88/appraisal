@@ -2178,3 +2178,20 @@
     transform: none;
   }
 }
+
+/* Slim tool navbar: no menu any more, so the app name stays visible on every screen width. */
+@media (max-width: 1024px) {
+  .ypym-header-v2 .logo-group .logo-text { display: inline-flex !important; }
+}
+@media (max-width: 480px) {
+  .ypym-header-v2 .header-inner { padding: 0 14px; }
+  .ypym-header-v2 .logo-group { gap: 6px; }
+  .ypym-header-v2 .logo-group .logo-icon { height: 24px !important; width: 24px !important; }
+  .ypym-header-v2 .logo-text { font-size: 14px; gap: 4px; }
+  .ypym-header-v2 .header-right { gap: 4px; }
+  .ypym-header-v2 .header-pricing-link { padding: 6px 8px; }
+  .ypym-header-v2 .header-contact-pill { padding: 0 12px; }
+}
+@media (max-width: 359px) {
+  .ypym-header-v2 .logo-text-suffix { display: none; }
+}
